@@ -75,7 +75,7 @@ Egresado de **Informática en la FES Cuautitlán (UNAM)** con experiencia en des
 ## Publicación, Educación y Certificaciones
 
 - **Publicación (Mayo 2026):** *Sistema Automatizado de Gestión de Residuos con Sensor de Nivel y Activación por Proximidad* — Autor y ponente en el **Congreso Internacional sobre la Enseñanza y Aplicación de las Matemáticas** (Memorias del Congreso, ISSN `2448-7945`).
-- **Educación:** Licenciatura en Informática — **Universidad Nacional Autónoma de México (UNAM), FES Cuautitlán** *(ago 2022 – presente)*.
+- **Educación:** Licenciatura en Informática — **Universidad Nacional Autónoma de México (UNAM), FES Cuautitlán** *(ago 2022 – 2026 · 100% de créditos, título en trámite)*.
 - **Certificaciones:**
   - *IBM Introduction to DevOps* (ene 2026)
   - *IBM Introduction to Cloud Computing* (dic 2025)
